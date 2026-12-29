@@ -7,7 +7,8 @@ Record Collection
 
  1. View Records
  2. Add Records
- 3. Exit
+ 3. Sort Records
+ 4. Exit
 
 ========================================
 """

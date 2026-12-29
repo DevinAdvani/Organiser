@@ -1,7 +1,5 @@
 import csv
 
-
-
 def view_records():
     with open("records.csv", "r", newline="") as file:
 

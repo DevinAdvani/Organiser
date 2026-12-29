@@ -1,6 +1,5 @@
 import csv 
 
-
 def add_records():
     column_names = ["Record Name", "Artist Name", "Album or Single"]
 
