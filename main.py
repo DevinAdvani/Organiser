@@ -1,57 +1,29 @@
 import os
+import sys 
 
-keep_running = True 
+from screens.home_screen import home_screen
+from screens.view_records import view_records 
+from screens.add_records import add_records
 
-homescreen_text = """
-========================================
-       PERSONAL COLLECTION MANAGER
-========================================
-
- MAIN MENU
-
- 1. View collections
- 2. Add collection
- 3. Add item
- 4. Search
- 5. Edit item
- 6. Delete item
- 7. Statistics
- 8. Exit
-
-========================================
-"""
 
 user_decision = "0"
 
-while keep_running:
+while True:
 
     if user_decision == "0":
-        print(homescreen_text)
+        user_decision = home_screen() 
 
     elif user_decision == "1":
-        print("Decision 1")
+        user_decision = view_records()
 
-    elif user_decision == "1":
-        print("Decision 2")
+    elif user_decision == "2":
+        user_decision = add_records()
 
-    elif user_decision == "1":
-        print("Decision 3")
-
-    elif user_decision == "1":
-        print("Decision 4")
-
-    elif user_decision == "1":
-        print("Decision 5")
-
-    elif user_decision == "1":
-        print("Decision 6")
-
-    elif user_decision == "1":
-        print("Decision 7")
+    elif user_decision == "3":
+        sys.exit()
 
     else:
         print("Invalid Input")
 
-    user_decision = input("Selection: ")
 
     os.system('cls' if os.name == 'nt' else 'clear')
